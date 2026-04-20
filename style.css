@@ -3774,7 +3774,7 @@ footer p {
     .contact-form-section {
         grid-template-columns: 1fr;
         gap: 40px;
-    }
+    }  
 
     .form-row {
         grid-template-columns: 1fr;
